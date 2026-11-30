@@ -2,7 +2,7 @@
 
 Repositório dedicado aos meus primeiros passos com Python, durante meu primeiro bimestre da matéria Linguagem de Programação I.
 
-## — Atividades que realizei
+## — Conteúdo estudado:
 
 - **Atividade 01:** Situação-problema — 12 de fevereiro de 2026
 - **Atividade 02:** Sistema de regras — 12 de fevereiro de 2026
