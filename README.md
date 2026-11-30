@@ -1,6 +1,6 @@
 # Python — Atividades da Faculdade
 
-Repositório dedicado aos meus primeiros passos com Python, durante meu primeiro bimestre da matéria Linguagem de Programação I.
+Repositório dedicado aos meus primeiros passos em Python, durante o primeiro bimestre da matéria Linguagem de Programação I.
 
 ## — Conteúdo estudado:
 
